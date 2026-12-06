@@ -147,7 +147,7 @@ Lite 的构建链路是 `aapt2 + javac + d8 + zipalign + apksigner`，不依赖 
 
 ## License
 
-仓库尚未添加 `LICENSE`；发布前请选择许可证。第三方依赖遵循各自许可证，包括 Flutter（BSD-3-Clause）、Conscrypt（Apache-2.0）和 Noto Sans SC（SIL OFL 1.1）。
+仓库尚未添加 `LICENSE`。第三方依赖遵循各自许可证，包括 Flutter（BSD-3-Clause）、Conscrypt（Apache-2.0）和 Noto Sans SC（SIL OFL 1.1）。
 
 <details>
 <summary>English</summary>
