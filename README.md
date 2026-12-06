@@ -16,7 +16,7 @@ AI 学科解题工作台，完整版 + Lite 双版本。
 | 模型 | DeepSeek / Qwen / OpenAI 兼容 | 仅 DeepSeek |
 | 图片 | 多图、多题拆分 | 单图、一图一题 |
 | 公式 | 完整 LaTeX | 轻量排版 |
-| 上下文 | 自动裁剪 | 约 32K |
+| 上下文 | 4K-32K可修改 | 约 32K |
 | 思考 | 按服务商可调 | 固定高 |
 | 历史 | 侧边栏 | 不保存 |
 | Key | 自备 | 自备 |
@@ -55,4 +55,4 @@ Lite：`aapt2 + javac + d8 + zipalign + apksigner`，详见 `lite/LITE-README.md
 
 ## License
 
-尚未添加 LICENSE；第三方依赖遵循各自许可证（Flutter BSD-3-Clause、Conscrypt Apache-2.0、Noto Sans SC SIL OFL 1.1）。
+尚未添加 LICENSE；第三方依赖遵循各自许可证（Flutter BSD-3-Clause、Conscrypt Apache-2.0、Noto Sans SC SIL OFL 1.1）
