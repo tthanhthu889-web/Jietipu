@@ -5,7 +5,7 @@
   <p>
     <img alt="Android 4.0+" src="https://img.shields.io/badge/Android-4.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white" />
     <img alt="Flutter" src="https://img.shields.io/badge/Flutter-3.47-02569B?style=flat-square&logo=flutter&logoColor=white" />
-    <img alt="Full 1.3.0" src="https://img.shields.io/badge/Full-1.3.0-7E3C50?style=flat-square" />
+    <img alt="Full 1.3.0" src="https://img.shields.io/badge/Full-1.3.1-7E3C50?style=flat-square" />
     <img alt="Lite 4.9MB" src="https://img.shields.io/badge/Lite-4.9MB-7E3C50?style=flat-square" />
   </p>
 </div>
@@ -28,16 +28,16 @@
 | 安装包 | 约 82 MB | 约 4.9 MB |
 | 技术 | Flutter 3.47 | 原生 Java |
 | 模型 | DeepSeek / Qwen / OpenAI 兼容 | 默认 DeepSeek，可配置兼容接口 |
-| 图片 | 最多 3 张，多题自动拆分 | 最多 3 张，多题自动拆分 |
+| 图片 | 最多 10 张，多题自动拆分 | 最多 3 张，多题自动拆分 |
 | 公式 | 完整 LaTeX 排版 | 本地 KaTeX 排版 |
-| 上下文 | 最近 8 条历史，每条最多 16K 字符 | 约 32K 字符裁剪 |
+| 上下文 | 全部历史，不裁剪 | 约 32K 字符裁剪 |
 | 输出上限 | 4K–32K 可调 | 4K–32K 可调 |
 | 思考强度 | 按服务商切换档位 | 按服务商切换档位，默认「高」 |
 | 历史 | 侧边栏多对话 | 历史弹窗 |
 | 主题 | 深色 / 浅色 | 深色 / 浅色 |
 | API Key | 用户自备 | 用户自备 |
 
-完整版没有单独的“上下文长度”设置：每轮会带当前对话最近 8 条历史消息，每条最多 16000 字符，再带当前追问；实际可用窗口由所接模型决定。Lite 则按约 32K 字符裁剪历史。
+完整版没有单独的“上下文长度”设置，也不在客户端裁剪历史：每轮会带当前对话的全部历史，再带当前追问；实际可用窗口由所接模型决定。Lite 则按约 32K 字符裁剪历史。
 
 完整版还独占 **错题本、题图裁剪和批改模式**。
 
@@ -90,7 +90,7 @@ Lite 用原生 Java 重写，才能下探到 Android 4.0，并把安装包压到
 > 两个版本都**不内置 API Key**。请自备 API Key，API 按量计费。
 
 1. 在 [Releases](https://github.com/tthanhthu889-web/Jietipu/releases) 下载 APK：
-   - 完整版：`jietibu-v1.3.0-android-arm64.apk`
+   - 完整版：`jietibu-v1.3.1-android-arm64.apk`
    - Lite：`jietibu-lite-2.0.2.apk`
 2. 允许「未知来源」，侧载安装。
 3. 打开 App：
@@ -176,7 +176,7 @@ Lite 的构建链路是 `aapt2 + javac + d8 + zipalign + apksigner`，不依赖 
 **Jietibu** is an AI homework workspace with two Android builds:
 
 - **Full** — Flutter, Android 7+, ~82 MB. Photo-to-multi-question splitting, Chinese/math/English presets, full LaTeX, history sidebar, wrong-question notebook, image cropping, and an **experimental grading mode**. Provider-specific reasoning effort is supported.
-- **Lite** — native Java, Android 4.0+, ~4.9 MB. One-page multi-question splitting, question tabs, history, KaTeX rendering, configurable provider/model/effort/output, and up to 3 images.
+- **Lite** — native Java, Android 4.0+, ~4.9 MB. One-page multi-question splitting, question tabs, history, KaTeX rendering, configurable provider/model/effort/output, and up to 10 images; Lite supports up to 3.
 
 Both ship without an API key. Conversations stay on-device; requests go directly to the model endpoint you configure. AI output is for study reference only.
 
