@@ -6,7 +6,6 @@
     <img alt="Android 4.0+" src="https://img.shields.io/badge/Android-4.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white" />
     <img alt="Flutter" src="https://img.shields.io/badge/Flutter-3.47-02569B?style=flat-square&logo=flutter&logoColor=white" />
     <img alt="Lite 3.7MB" src="https://img.shields.io/badge/Lite-3.7MB-7E3C50?style=flat-square" />
-    <img alt="No bundled key" src="https://img.shields.io/badge/API%20Key-BYOK-9A6A2F?style=flat-square" />
   </p>
 </div>
 
@@ -24,7 +23,7 @@
 | 模型 | DeepSeek / Qwen / OpenAI 兼容 | 仅 DeepSeek |
 | 图片 | 最多 3 张，多题自动拆分 | 单张，一图一题 |
 | 公式 | 完整 LaTeX 排版 | 轻量符号/分式排版 |
-| 上下文 | 自动裁剪最近对话 | 约 32K 字符 |
+| 上下文 | 4K–32K 可调节 | 约 32K 字符 |
 | 思考强度 | 按服务商切换档位 | 固定「高」 |
 | 历史 | 侧边栏多对话 | 仅当前会话，不保存 |
 | 主题 | 深色 / 浅色 | 深色 / 浅色 |
@@ -74,7 +73,7 @@ Lite 用原生 Java 重写，才能下探到 Android 4.0，并把安装包压到
 > 两个版本都**不内置 API Key**。请自备 DeepSeek Key（完整版也支持其他 OpenAI Responses 兼容接口），API 按量计费。
 
 1. 在 [Releases](https://github.com/tthanhthu889-web/Jietipu/releases) 下载 APK：
-   - 完整版：`jietibu-v1.2.2-arm64.apk`
+   - 完整版：`jietibu-v1.2.2-android-arm64.apk`
    - Lite：`jietibu-lite-1.0.0.apk`
 2. 允许「未知来源」，侧载安装。
 3. 打开 App：
@@ -158,6 +157,6 @@ Lite 的构建链路是 `aapt2 + javac + d8 + zipalign + apksigner`，不依赖 
 - **Full** — Flutter, Android 7+, ~92 MB. Photo-to-multi-question splitting, Chinese/math/English presets, full LaTeX, history sidebar, provider-specific reasoning effort.
 - **Lite** — native Java, Android 4.0+, ~3.7 MB. DeepSeek-only, 32K context, fixed high reasoning, one image per question, lightweight formula formatting.
 
-Both are BYOK: no API key is bundled. Conversations stay on-device; requests go directly to the model endpoint you configure. AI output is for study reference only.
+Both ship without an API key. Conversations stay on-device; requests go directly to the model endpoint you configure. AI output is for study reference only.
 
 </details>
