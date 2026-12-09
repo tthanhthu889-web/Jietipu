@@ -5,7 +5,7 @@
   <p>
     <img alt="Android 4.0+" src="https://img.shields.io/badge/Android-4.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white" />
     <img alt="Flutter" src="https://img.shields.io/badge/Flutter-3.47-02569B?style=flat-square&logo=flutter&logoColor=white" />
-    <img alt="Full 1.3.0" src="https://img.shields.io/badge/Full-1.3.1-7E3C50?style=flat-square" />
+    <img alt="Full 1.3.2" src="https://img.shields.io/badge/Full-1.3.1-7E3C50?style=flat-square" />
     <img alt="Lite 4.9MB" src="https://img.shields.io/badge/Lite-4.9MB-7E3C50?style=flat-square" />
   </p>
 </div>
