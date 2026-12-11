@@ -1,6 +1,6 @@
 <div align="center">
   <img src="icon.png" width="96" alt="解题簿" />
-  <h1>解题簿 · Jietibu</h1>
+  <h1>解题簿</h1>
   <p><strong>AI 学科解题工作台</strong><br />完整版 + Lite</p>
   <p>
     <img alt="Android 4.0+" src="https://img.shields.io/badge/Android-4.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white" />
