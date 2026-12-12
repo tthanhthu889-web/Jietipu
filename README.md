@@ -90,7 +90,7 @@ Lite 用原生 Java 重写，才能下探到 Android 4.0，并把安装包压到
 > 两个版本都**不内置 API Key**。请自备 API Key，API 按量计费。
 
 1. 在 [Releases](https://github.com/tthanhthu889-web/Jietipu/releases) 下载 APK：
-   - 完整版：`jietibu-v1.3.2-android-arm64.apk`
+   - 完整版：`jietibu-v1.3.3-android-arm64.apk`
    - Lite：`jietibu-lite-2.0.3.apk`
 2. 允许「未知来源」，侧载安装。
 3. 打开 App：
