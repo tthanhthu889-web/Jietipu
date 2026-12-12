@@ -1,11 +1,11 @@
 <div align="center">
   <img src="icon.png" width="96" alt="解题簿" />
-  <h1>解题簿</h1>
+  <h1>解题簿 · Jietibu</h1>
   <p><strong>AI 学科解题工作台</strong><br />完整版 + Lite</p>
   <p>
     <img alt="Android 4.0+" src="https://img.shields.io/badge/Android-4.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white" />
     <img alt="Flutter" src="https://img.shields.io/badge/Flutter-3.47-02569B?style=flat-square&logo=flutter&logoColor=white" />
-    <img alt="Full 1.3.2" src="https://img.shields.io/badge/Full-1.3.1-7E3C50?style=flat-square" />
+    <img alt="Full 1.3.3" src="https://img.shields.io/badge/Full-1.3.3-7E3C50?style=flat-square" />
     <img alt="Lite 4.9MB" src="https://img.shields.io/badge/Lite-4.9MB-7E3C50?style=flat-square" />
   </p>
 </div>
@@ -25,7 +25,7 @@
 | --- | --- | --- |
 | 定位 | 主力机、整页作业、批改 | 旧机、备用机、快速提问 |
 | 最低系统 | Android 7.0 · API 24 | Android 4.0 · API 14 |
-| 安装包 | 约 82 MB | 约 4.9 MB |
+| 安装包 | 约 84 MB | 约 4.9 MB |
 | 技术 | Flutter 3.47 | 原生 Java |
 | 模型 | DeepSeek / Qwen / OpenAI 兼容 | 默认 DeepSeek，可配置兼容接口 |
 | 图片 | 最多 10 张，多题自动拆分 | 最多 3 张，多题自动拆分 |
@@ -63,8 +63,9 @@ Lite 用原生 Java 重写，才能下探到 Android 4.0，并把安装包压到
 ### 完整版
 
 - **整页拆题**：一张图里有多道题，先按题号切分，再逐题解答
-- **三科预设**：语文、数学、英语分别使用对应的长提示词
+- **三科预设**：语文、数学、英语分别使用对应的长提示词；数学提示词同步了“又∵”、另解、禁 ∑/阶乘、数轴作图等规范
 - **LaTeX 公式**：支持 `$...$`、`$$...$$`、`\(...\)`、`\[...\]`，长公式可横滑
+- **MathJax 示意图**：模型用带 `mathjax` 标记的代码块输出数轴、几何示意图，回答里直接渲染为 SVG；普通公式仍走本地公式排版
 - **思考强度**：DeepSeek（无/低/高/最高）、Qwen（无/低/高/极高）、OpenAI（无/低/中/高/极高/最高）
 - **历史侧边栏**：新建、切换、重命名、删除对话；记录保存在本机
 - **错题本**：从题目菜单收录题干与解答，按时间查看、删除或清空
@@ -168,7 +169,7 @@ Lite 的构建链路是 `aapt2 + javac + d8 + zipalign + apksigner`，不依赖 
 
 ## License
 
-仓库尚未添加 `LICENSE`。第三方依赖遵循各自许可证，包括 Flutter（BSD-3-Clause）、Conscrypt（Apache-2.0）、KaTeX（MIT）和 Noto Sans SC（SIL OFL 1.1）。
+仓库尚未添加 `LICENSE`；发布前请选择许可证。第三方依赖遵循各自许可证，包括 Flutter（BSD-3-Clause）、Conscrypt（Apache-2.0）、KaTeX（MIT）、MathJax（Apache-2.0）和 Noto Sans SC（SIL OFL 1.1）。
 
 <details>
 <summary>English</summary>
