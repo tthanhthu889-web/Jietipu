@@ -1,6 +1,6 @@
 <div align="center">
   <img src="icon.png" width="96" alt="解题簿" />
-  <h1>解题簿 · Jietibu</h1>
+  <h1>解题簿</h1>
   <p><strong>AI 学科解题工作台</strong><br />完整版 + Lite</p>
   <p>
     <img alt="Android 4.0+" src="https://img.shields.io/badge/Android-4.0%2B-3DDC84?style=flat-square&logo=android&logoColor=white" />
@@ -195,7 +195,7 @@ Lite 的构建链路是 `aapt2 + javac + d8 + zipalign + apksigner`，不依赖 
 
 ## License
 
-仓库尚未添加 `LICENSE`；发布前请选择许可证。第三方依赖遵循各自许可证，包括 Flutter（BSD-3-Clause）、Conscrypt（Apache-2.0）、KaTeX（MIT）、MathJax（Apache-2.0）、TikZJax（GPL-3.0+，公开发布前需评估 GPL 合规）和 Noto Sans SC（SIL OFL 1.1）。
+仓库尚未添加 `LICENSE`。第三方依赖遵循各自许可证，包括 Flutter（BSD-3-Clause）、Conscrypt（Apache-2.0）、KaTeX（MIT）、MathJax（Apache-2.0）、TikZJax（GPL-3.0+，公开发布前需评估 GPL 合规）和 Noto Sans SC（SIL OFL 1.1）。
 
 <details>
 <summary>English</summary>
